@@ -1,0 +1,16 @@
+{
+  "agent_name": "SRE Assistant Agent",
+  "agent_type": "text",
+  "accessor": "text",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "response": {
+        "type": "string",
+        "description": "The full SRE assistant response in markdown format"
+      }
+    },
+    "required": ["response"]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "agent_name": "SRE Assistant Agent",
+  "agent_id": "69982a7bad21b9c50a06f9a9",
+  "description": "Conversational SRE agent that analyzes incidents, generates root cause hypotheses, drafts postmortem documents, provides remediation guidance, explains SRE concepts (SLOs/SLIs/error budgets), and suggests runbook steps. Uses web search for real-time troubleshooting context.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The full SRE assistant response in markdown format"
+  }
+}

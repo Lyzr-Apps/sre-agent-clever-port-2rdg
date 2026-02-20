@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "sre_assistant_agent": {
+      "agent_id": "69982a7bad21b9c50a06f9a9",
+      "name": "SRE Assistant Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "type": "single"
+    }
+  }
+}
